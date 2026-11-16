@@ -4,7 +4,7 @@
 
 Open source software for visualizing and generating publication-ready plots from processed <sup>1</sup>H magnetic resonance spectroscopy (MRS) data.
 
-[Download the latest release](https://github.com/lilively/MRSplotter/releases/latest) · [Source code on GitHub](https://github.com/lilively/MRSplotter) · [DOI: 10.5281/zenodo.18186303](https://doi.org/10.5281/zenodo.18186303)
+[Download the latest release](https://github.com/lilively/MRSplotter/releases/latest) · [Source code on GitHub](https://github.com/lilively/MRSplotter) · [DOI: 10.5281/zenodo.24195226](https://doi.org/10.5281/zenodo.24195226)
 
 *Version 2.0, developed by Lili Fanni Tóth at MIDAlab, Institute of Biotechnology and Biomedicine (IBB), Universitat Autònoma de Barcelona (UAB).*
 
