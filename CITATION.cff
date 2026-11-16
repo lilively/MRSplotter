@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use MRSplotter in your research, please cite it as indicated below."
+title: "MRSplotter"
+version: "1.0.0"
+date-released: 2026-03-15
+repository-code: "https://github.com/lilively/MRSplotter"
+license: MIT
+keywords:
+  - "magnetic resonance spectroscopy"
+  - "MRS"
+  - "metabolomics"
+  - "visualization"
+  - "MIDAlab"
+  - "IBB"
+  - "UAB"
+authors:
+  - family-names: "Tóth"
+    given-names: "Lili"
+    affiliation: "MIDAlab, Institut de Biotecnologia i de Biomedicina (IBB), Department of Biochemistry and Molecular Biology, Faculty of Biosciences, Universitat Autònoma de Barcelona"
+  - family-names: "Julià-Sapé"
+    given-names: "Margarida"
+    affiliation: "MIDAlab, Institut de Biotecnologia i de Biomedicina (IBB), Department of Biochemistry and Molecular Biology, Faculty of Biosciences, Universitat Autònoma de Barcelona"

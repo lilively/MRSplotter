@@ -67,4 +67,29 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
+## Funding and Acknowledgments
 
+This software was developed at the **Metabolomics and Imaging Data Lab (MIDAlab)** within the **Institut de Biotecnologia i de Biomedicina (IBB)** at the **Universitat Autònoma de Barcelona (UAB)**.
+
+### Academic Affiliations & Supervision
+* **PhD Researcher:** **Lili Tóth** 
+  * *Affiliation:* Department of Biochemistry and Molecular Biology, Faculty of Biosciences, Universitat Autònoma de Barcelona.
+  * *Fellowship:* Recipient of the **B21P0049** predoctoral fellowship from the Universitat Autònoma de Barcelona.
+* **PhD Supervisor:** **Dr. Margarida Julià-Sapé**
+  * *Affiliation:* MIDAlab, Institut de Biotecnologia i de Biomedicina (IBB) & Department of Biochemistry and Molecular Biology, Faculty of Biosciences, Universitat Autònoma de Barcelona.
+
+### Financial Support
+The authors gratefully acknowledge financial support from the following funding agencies and projects:
+
+* **Instituto de Salud Carlos III (ISCIII, Spain):**
+  * Proyectos de Investigación en Salud 2020: Grants `PI20/00064` and `PI20/00360`.
+  * **CIBER-BBN:** Centro de Investigación Biomédica en Red en Bioingeniería, Biomateriales y Nanomedicina (Grant `CB06/01/0010`), an initiative of ISCIII co-funded by the European Regional Development Fund (EU FEDER).
+* **Spanish National Research Agencies & Ministries:**
+  * Agencia Española de Investigación (AEI): Project `PID2024-155606OB-I00`.
+  * Ministerio de Economía y Competitividad: Project `SAF2014-52332-R`.
+  * Ministerio de Educación y Ciencia (MEC): Project `SAF2005-03650`.
+* **Generalitat de Catalunya:**
+  * Xarxa de Referència en Tecnologies de la Salut (Xartecsalut), Grant `2021 XARDI 00021`.
+* **European Union Framework Programmes:**
+  * Sixth Framework Programme (FP6): Grant `FP6-2002-LIFESCIHEALTH-503094`.
+  * Fifth Framework Programme (FP5): Grant `FP5-IST-1999-10310`.
