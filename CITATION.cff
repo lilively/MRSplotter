@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use MRSplotter in your research, please cite it as indicated below."
 title: "MRSplotter"
+type: software
+doi: "10.5281/zenodo.18186303"
 version: "1.0.0"
 date-released: 2026-03-15
 repository-code: "https://github.com/lilively/MRSplotter"

@@ -1,7 +1,7 @@
 <!-- # MRSplotter -->
 
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.18186338-383B96?style=for-the-badge)](https://doi.org/10.5281/zenodo.20627314)[![Documentation](https://img.shields.io/badge/Docs-Read_the_Docs-383B96?style=for-the-badge&logo=readthedocs&logoColor=white)](https://mrsplotter.readthedocs.io)
+[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24195226-383B96?style=for-the-badge)](https://doi.org/10.5281/zenodo.24195226)[![Documentation](https://img.shields.io/badge/Docs-Read_the_Docs-383B96?style=for-the-badge&logo=readthedocs&logoColor=white)](https://mrsplotter.readthedocs.io)
 
 
 <h1><img src="resources/icon-512x512.png" alt="MRS Plotter Logo" height="60" style="vertical-align: middle;"> MRSplotter</h1>
@@ -66,6 +66,24 @@ Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
+## How to Cite
+ 
+If you use MRSplotter in your research, please cite it. Citation metadata are provided in [CITATION.cff](CITATION.cff); on GitHub you can also use the **"Cite this repository"** button in the sidebar to copy the reference in APA or BibTeX format.
+ 
+The DOI below always points to the latest release. To cite the exact version you used, take its DOI from the [Zenodo record](https://doi.org/10.5281/zenodo.18186303).
+ 
+> Tóth, L., & Julià-Sapé, M. (2026). *MRSplotter* [Computer software]. https://doi.org/10.5281/zenodo.18186303
+ 
+```bibtex
+@software{toth_mrsplotter_2026,
+  author  = {Tóth, Lili and Julià-Sapé, Margarida},
+  title   = {MRSplotter},
+  year    = {2026},
+  doi     = {10.5281/zenodo.18186303},
+  url     = {https://github.com/lilively/MRSplotter}
+}
+```
+
 
 ## Funding and Acknowledgments
 
