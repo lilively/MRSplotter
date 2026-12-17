@@ -8,7 +8,7 @@ Open source software for visualizing and generating publication-ready plots from
 
 *Version 2.0, developed by Lili Fanni Tóth at MIDAlab, Institute of Biotechnology and Biomedicine (IBB), Universitat Autònoma de Barcelona (UAB).*
 
-## Overview
+## Overview xxxxxxxxxxxxxxxxxxxx
 
 MRSplotter is a specialized software tool designed for visualizing magnetic resonance spectroscopy data and generating publication-quality figures from various file formats. The application accommodates both single-voxel and multivoxel spectral data files. Users can view and edit the data and subsequently export it in CSV or standardized XML format. This workflow enables modifications, such as adding missing information, before using the files for plotting. MRSplotter produces a range of plot types, including subplots and overlaid spectra, and exports figures suitable for both publication and presentation.
 
